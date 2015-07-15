@@ -12,4 +12,4 @@ Please add the following (near the end, after `-vmargs`) to the `eclipse.ini` fi
 
 Import the [`scala_code_templates.xml`](https://raw.githubusercontent.com/mind-era/zizized/development_docs/scala_code_templates.xml) using the `Window` | `Preferences` | `Scala` | `Editor` | `Templates` | `Import...`.
 
-Use sbt's `eclipse with-source=true` to generate the project and import it to eclipse.
+Use sbt's `eclipse` to generate the project and import it to eclipse.
